@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Case Studies — Eduardo León</title>
+  <desc id="desc">Mission Control orbital engineering banner. Engineering connected systems.</desc>
+  <defs>
+    <!-- Edit grid spacing here; edit opacity in the grid group below. -->
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#91A9B5" stroke-width="1"/>
+    </pattern>
+    <clipPath id="canvas"><rect width="1200" height="480" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <g id="background"><rect width="1200" height="480" fill="#101820"/></g>
+    <g id="background-grid" opacity="0.08"><rect width="1200" height="480" fill="url(#grid)"/></g>
+    <g id="orbital-illustration" fill="none" stroke="#91A9B5" stroke-width="1.6">
+      <circle cx="947" cy="221" r="130" opacity="0.70"/>
+      <circle cx="947" cy="221" r="172" stroke-dasharray="3 9" opacity="0.48"/>
+      <ellipse cx="947" cy="221" rx="196" ry="62" transform="rotate(-35 947 221)" opacity="0.82"/>
+      <ellipse cx="947" cy="221" rx="196" ry="62" transform="rotate(50 947 221)" opacity="0.60"/>
+      <path d="M947 37V405M755 221H1139" stroke-dasharray="4 8" opacity="0.30"/>
+      <circle cx="947" cy="221" r="7" fill="#1C2933" stroke="#91A9B5"/>
+      <circle cx="1084" cy="120" r="6" fill="#D68B52" stroke="none"/>
+      <circle cx="837" cy="331" r="5" fill="#81B29A" stroke="none"/>
+    </g>
+    <g id="identity" font-family="Space Grotesk, Arial, sans-serif">
+      <text x="64" y="73" font-family="IBM Plex Mono, Consolas, monospace" font-size="17" letter-spacing="2.8" fill="#D68B52">ENGINEERING LOGBOOK / SELECTED WORK</text>
+      <text x="58" y="172" font-size="65" font-weight="700" letter-spacing="-2" fill="#E9E6DC">ENGINEERING</text>
+      <text x="58" y="258" font-size="65" font-weight="700" letter-spacing="-2" fill="#E9E6DC">CASE STUDIES</text>
+      <text x="64" y="309" font-size="29" font-weight="400" fill="#91A9B5">Eduardo León · Systems Integration</text>
+    </g>
+    <g id="footer" font-family="IBM Plex Mono, Consolas, monospace">
+      <path d="M64 382H1136" stroke="#91A9B5" stroke-opacity="0.35"/>
+      <text x="64" y="424" font-size="19" letter-spacing="1.4" fill="#E9E6DC">ENGINEERING CONNECTED SYSTEMS.</text>
+      <circle cx="1129" cy="417" r="4" fill="#81B29A"/>
+    </g>
+  </g>
+</svg>
