@@ -51,6 +51,43 @@ Python and Node.js services supported monitoring and administration, with a Reac
 | Document and relational storage | Different administrative and telemetry access patterns | Additional database operations and maintenance |
 | Vendor-specific telemetry mapping | Consistent interpretation of heterogeneous measurements | Device-specific integration effort |
 
+## Visual evidence
+
+The following anonymized screenshots document selected
+features of the original monitoring platform.
+
+### Multi-vendor device inventory
+
+![Site device inventory](assets/screenshots/device-inventory.jpg)
+
+*Figure 3 — Centralized site-level inventory displaying
+DVRs, UPS equipment and connected IoT devices.*
+
+### Operational alert management
+
+![Operational alert management](assets/screenshots/alert-management.jpg)
+
+*Figure 4 — Operational alert interface displaying
+device disconnections, unexpected shutdowns,
+UPS battery usage and event occurrence counters.*
+
+### Historical alert reporting
+
+![Historical alert reporting](assets/screenshots/alert-reporting.jpg)
+
+*Figure 5 — Historical alert reporting interface
+with date-based filtering and report export controls.*
+
+### Evidence scope
+
+These screenshots represent selected features of
+the historical implementation. Sensitive identifiers
+have been removed for publication.
+
+The images illustrate application capabilities
+rather than independently verified production
+performance metrics.
+
 ## Troubleshooting and validation
 
 Integration involved local and remote connectivity checks, protocol-level diagnostics, physical measurement comparisons and controlled equipment-state transitions. Incremental demonstrations and technical documentation supported customer acceptance.
