@@ -9,6 +9,7 @@ Selected engineering work by Eduardo León, focused on network infrastructure, t
 | ID | Project | Focus |
 | --- | --- | --- |
 | [ENG-001](case-studies/ENG-001/README.md) | Distributed Infrastructure Monitoring System | Network architecture, device integration, cloud-hosted monitoring |
+| [ENG-002](case-studies/ENG-002/README.md) | TeleFireGuardIA — UAV Wildfire Monitoring | UAV systems integration, telecommunications, software architecture |
 
 ## Approach
 
